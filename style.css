@@ -1,0 +1,63 @@
+.body{
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+header{
+    position: absolute;
+    width: 100%;
+    height: 20%;
+    background-color: #ffadad;
+    padding: 20px;
+
+}
+
+main{
+    position: absolute;
+    top: 20%;
+    width: 100%;
+    height: 60%;
+    background-color: rgb(230, 28, 28);
+
+}
+
+.buttons{
+    position: relative;
+    
+}
+
+.button{
+    background-color: #ee6969;
+    padding: 1% 2%;
+}
+
+/*id는 #으로 처리*/
+#bt-one{
+    position: absolute;
+    left:10px;
+
+
+}
+
+#bt-two{
+    position: absolute;
+    left:100px;
+}
+
+#bt-three{
+    left:200px;
+    position: absolute;
+}
+
+
+
+
+footer{
+    position: absolute;
+    top: 80%;
+    width: 100%;
+    height: 20%;
+    background-color: blueviolet;
+}
+
