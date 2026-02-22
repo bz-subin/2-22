@@ -1,11 +1,32 @@
-.footer{
+.body{
+    position: relative;
     width: 100%;
-    height: 50px;
+    height: 100%;
+}
+
+header{
+    position: absolute;
+    width: 100%;
+    height: 20%;
+    background-color: #ffadad;
+    padding: 20px;
+
+}
+
+main{
+    position: absolute;
+    top: 20%;
+    width: 100%;
+    height: 60%;
+    background-color: rgb(230, 28, 28);
+
+}
+
+footer{
+    position: absolute;
+    top: 80%;
+    width: 100%;
+    height: 20%;
     background-color: blueviolet;
 }
 
-.header{
-    width: 100%;
-    height: 50px;
-    background-color: #ffadad;
-}
